@@ -1,0 +1,3 @@
+Database Aplikasi
+project-name = redus-app
+password = dy3GvFhw6oGpsKeu
